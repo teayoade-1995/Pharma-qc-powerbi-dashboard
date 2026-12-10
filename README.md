@@ -48,8 +48,8 @@ A Quality Manager can filter by HPLC-02 and immediately see the Impurity problem
 Fixing HPLC-02 could reduce total failures by ~35%.
 
 ## Files in this Repo
-- Pharma_QC_Dashboard.pbix - Power BI file
-- screenshots/ - Dashboard screenshots
+- Pharma_QC_Dashboard.pbix - Power BI file (open in Power BI Desktop)
+- Pharma_QC_Dashboard.pdf - Dashboard export (view instantly)
 
 ## Author
 Aspiring Data Analyst | Pharma QC & Manufacturing Analytics
