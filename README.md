@@ -39,9 +39,9 @@ This dashboard turns raw QC data into a live view that a Quality Manager can use
 
 ## Key Findings
 1. Overall fail rate: 6.50% (26 fails out of 400 batches)
-2. HPLC-02 is the worst machine: 10.71% fail rate - almost 2x the site average of 6.50%
+2. HPLC-02 is the worst machine: 10.71% fail rate -  1.65x the site average
 3. Top fail reason: Impurity high - 11 of 26 fails (42%)
-4. Smoking gun: HPLC-02 + Impurity high = 9 fails - 1/3 of ALL failures
+4. Strongest signal in the data: HPLC-02 + Impurity high = 9 fails - 1/3 of ALL failures
 
 ## Business Impact
 A Quality Manager can filter by HPLC-02 and immediately see the Impurity problem, instead of digging through Excel.
